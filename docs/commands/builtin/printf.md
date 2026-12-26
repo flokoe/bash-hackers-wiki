@@ -462,3 +462,6 @@ typeset -p foo
     line](../../snipplets/print_horizontal_line.md) uses some `printf` examples
 -   [Greg's BashFAQ 18: How can I use numbers with leading zeros in a
     loop, e.g., 01, 02?](http://mywiki.wooledge.org/BashFAQ/018)
+-   [Number Base Converter](https://aarrange.com/number-base-converter): shows
+    `0x41` in decimal, octal, hex and binary side by side, to compare with
+    the `%d`, `%o` and `%x` output

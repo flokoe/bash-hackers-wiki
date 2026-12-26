@@ -93,7 +93,7 @@ recognized to give a number-argument to `printf`:
 
 <u>**If more arguments than format specifiers**</u> are present,
 then the format string is re-used until the last argument is
-interpreted. If fewer format specifiers than arguments are present, then
+interpreted. If fewer arguments than format specifiers are present, then
 number-formats are set to zero, while string-formats are set to null
 (empty).
 
@@ -218,7 +218,7 @@ argument corresponding to a `%b` format.
 |`\r`|Prints a carriage-return|
 |`\t`|Prints a horizontal tabulator|
 |`\v`|Prints a vertical tabulator|
-|`\"`|Prints a `'`|
+|`\"`|Prints a `"`|
 |`\?`|Prints a `?`|
 |`<NNN>`|Interprets `<NNN>` as **octal** number and prints the corresponding character from the character set|
 |`\0<NNN>`|same as `<NNN>`|
